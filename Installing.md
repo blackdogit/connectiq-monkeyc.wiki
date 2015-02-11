@@ -10,7 +10,7 @@ To install the Connect IQ tools in this repository, you install via the installa
 
 ![Add Repository Dialog](images/install2.png)
 
-* Select the features you want from the tree. The "Developer Resources" category contains the sources for the features, and it is really only interesting if you want to browse the sources, but don't intent to make any changes - otherwise see [Making Changes]
+* Select the features you want from the tree. The "Developer Resources" category contains the sources for the features, and it is really only interesting if you want to browse the sources, but don't intent to make any changes - otherwise see [MakingChanges]
 
 ![The Black Dog IT Connect IQ Repository](images/install3.png)
 
