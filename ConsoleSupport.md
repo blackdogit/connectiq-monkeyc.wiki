@@ -11,5 +11,10 @@ If the PC value is for a file in the Connect IQ SDK or for resource where the so
 ![Console with links](images/console-support-no-file.png)
 
 ----
+## History
+
+- 2015-02-14 - 1.1.0 - Added the symbol/function name to the "file-no-found" dialog if available
+
+----
 
 The PC is converted to the sources files and line numbers using the `.prg.debug.xml` file of the current project as well as the file for the SDK. This is an internal, undocumented file of the Connect IQ development environment, and if the Connect IQ decides to change the format or content of the file, the feature will not function properly...
