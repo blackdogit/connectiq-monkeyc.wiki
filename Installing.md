@@ -6,7 +6,7 @@ To install the Connect IQ tools in this repository, you install via the installa
 
 ![Base Installation Manager](images/install-empty.png)
 
-* Press `Add...` and fill in the dialog with your name for the repository - e.g. "Connect IQ by BDIT" - and the URL for the repository: `http://blackdogit.github.io/connectiq-monkeyc/repository`.
+* Press `Add...` and fill in the dialog with your name for the repository - e.g. "Connect IQ by BDIT" - and the URL for the repository: [http://blackdogit.github.io/connectiq-monkeyc/repository](http://blackdogit.github.io/connectiq-monkeyc/repository).
 
 ![Add Repository Dialog](images/install-add-repository.png)
 
