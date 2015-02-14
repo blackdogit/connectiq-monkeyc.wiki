@@ -14,6 +14,10 @@ This repository currently have the following parts:
 
 To use this, you must [install from the Eclipse repository](Installing).
 
+## Reporting Issues
+
+If you find any problems with these tools or if you wish to propose new features, then fell free to do so via [Github Issues](/blackdogit/connectiq-monkeyc/issues).
+
 ## Next
 
 - a new Monkey C editor - not finished yet - based on XText that will incorporate all the functionality you are used to in Eclipse
