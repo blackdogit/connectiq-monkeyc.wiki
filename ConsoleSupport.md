@@ -1,6 +1,8 @@
 # Console Support
 
-The console support for Monkey C is a simple feature that will turn the "@PC = ...." lines inthe console into proper links to the relevant source files as shown below.
+For quite some time, I had a problem with a new data field, I just couldn't get to work. No matter what I did, I ended up with an `Out Of Memory` exception and a couple of lines like those shown below. Using the `prg.debug.xml` file in the `bin` folder I could decode the location for the problem, but it was rather irritating doing this again and again, not least because the PC value for the error message is in hex and the corresponding PC values in the `prg.debug.xml` file is in decimal.
+
+The console support for Monkey C is a simple feature that will turn the "@PC = ...." lines in the console into proper links to the relevant source files as shown below.
 
 ![Console with links](images/console-support.png)
 
