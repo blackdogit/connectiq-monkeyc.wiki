@@ -4,8 +4,6 @@ Welcome to the various tools for Garmin Connect IQ by Black Dog IT. This reposit
 
 (We keep our various Connect IQ applications and other commercial offerings in a different repository.)
 
-[![Build Status](https://travis-ci.org/blackdogit/connectiq-monkeyc.svg?branch=master)](https://travis-ci.org/blackdogit/connectiq-monkeyc)
-
 ## Content
 
 This repository currently have the following parts:
@@ -18,6 +16,9 @@ To use this, you must [install from the Eclipse repository](Installing).
 
 If you find any problems with these tools or if you wish to propose new features, then fell free to do so via [Github Issues](/blackdogit/connectiq-monkeyc/issues).
 
+## The Sources
+
+All sources are found on [GitHub](https://github.com/blackdogit/connectiq-monkeyc).
 ## Next
 
 - a new Monkey C editor - not finished yet - based on XText that will incorporate all the functionality you are used to in Eclipse
