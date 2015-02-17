@@ -12,6 +12,8 @@ This repository currently have the following parts:
 
 To use this, you must [install from the Eclipse repository](Installing).
 
+[![Build Status](https://travis-ci.org/blackdogit/connectiq-monkeyc.svg?branch=get-ci-working)](https://travis-ci.org/blackdogit/connectiq-monkeyc)
+
 ## Reporting Issues
 
 If you find any problems with these tools or if you wish to propose new features, then fell free to do so via [Github Issues](/blackdogit/connectiq-monkeyc/issues).
