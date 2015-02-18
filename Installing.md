@@ -2,6 +2,8 @@
 
 To install the Connect IQ tools in this repository, you install via the installation manager of Eclipse.
 
+## Installing
+
 * Open the manager with `Help -> Install New Software...`.
 
 ![Base Installation Manager](images/install-empty.png)
@@ -19,3 +21,12 @@ To install the Connect IQ tools in this repository, you install via the installa
 Note that the features in this repository depends on Eclipse 4.3 (Luna) and cannot be used with prior editions of Eclipse. This should not pose any problems as the Connect IQ functionality from Garmin also depends on this edition.
 
 [P2 Repository](http://blackdogit.github.io/connectiq-monkeyc/repository)
+
+## Update Sites
+
+There are two different update site for the tools:
+
+- the stable site - <http://blackdogit.github.io/connectiq-monkeyc/repository> - contains the results for the last successful compilation of the `master`
+- the beta site - <http://blackdogit.github.io/connectiq-monkeyc/beta/repository> - contains the results for the last successful compilation of all other branches
+
+Unless you have a specified reason not to, you should always use the stable site.
