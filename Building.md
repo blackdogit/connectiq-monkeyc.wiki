@@ -8,6 +8,6 @@
 
 - Commit changes
 
-A travis-ci job - see </blackdogit/connectiq-monkeyc/blob/master/.travis.yml> will perform a complete build and installed the new update site if all tests succeeds.
+A travis-ci job - see [.travis.yml](/blackdogit/connectiq-monkeyc/blob/master/.travis.yml) - will perform a complete build and installed the new update site if all tests succeeds.
 
 If you commit to `master`, the main repository is updated, otherwise the beta repository is updated.
