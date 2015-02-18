@@ -6,8 +6,8 @@
 
 - Update feature version if needed (also remember `pom.xml`). And version numbers in `...site/category.xml`. 
 
-- Compile using `mvn -Pide ...root`
+- Commit changes
 
-- Copy `...root/target/repository` to `gh-pages` branch (really replace)
+A travis-ci job - see </blackdogit/connectiq-monkeyc/blob/master/.travis.yml> will perform a complete build and installed the new update site if all tests succeeds.
 
-- Commit `gh-pages` branch
+If you commit to `master`, the main repository is updated, otherwise the beta repository is updated.
